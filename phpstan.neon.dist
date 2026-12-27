@@ -1,0 +1,13 @@
+parameters:
+    level: 10
+    phpVersion: 80100
+    paths:
+        - .
+    excludePaths:
+        - vendor (?)
+    bootstrapFiles:
+        - ../../../../vendor/autoload.php
+    scanDirectories:
+        - ../Carousel/Api
+        - ../ContentProvider/Api
+        - ../UiFormElements/Api
